@@ -1,4 +1,4 @@
-I am interested in quantum computing, data science, machine learning, critical / high performance systems, and decentralized, self-organized systems (swarm intelligence, reinforcement learning agents, game theory).
+I am interested in multi-agent learning and algorithmic game theory: equilibria and learning dynamics in environments with incomplete information, resource allocation and network structure, including mean-field limits.
 
 ## Collaborated on
 - [Cambridge Battlecode](https://github.com/lxorb/cbc-muteki): Participant and team member of team 'muteki'
