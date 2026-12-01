@@ -2,4 +2,4 @@ I am interested in multi-agent learning and algorithmic game theory: equilibria 
 
 ## Collaborated on
 - [Cambridge Battlecode](https://github.com/lxorb/cbc-muteki): Participant and team member of team 'muteki'
-- [ETH CodeClash](https://github.com/ETH-CodeClash): Game-Module Lead (responsible for the game rules and implementation)
+- [ETH CodeClash](https://github.com/ETH-CodeClash) ([website](https://codeclash.ch)): Game-Module Lead (responsible for the game rules and implementation)
